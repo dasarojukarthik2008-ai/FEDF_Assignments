@@ -1,0 +1,50 @@
+body {
+    background-color: lightcyan;
+    text-align: center;
+}
+
+.container {
+    text-align: center;
+}
+
+h1 {
+    color: darkblue;
+}
+
+.box {
+    width: 300px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0px 0px 10px gray;
+}
+
+h2 {
+    color: darkred;
+}
+
+p {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.pattern {
+    text-align: center;
+}
+
+.top {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.pattern1,
+.pattern2,
+.pattern3 {
+    background-color: lightblue;
+    padding: 20px;
+    border-radius: 10px;
+    width: 250px;
+    margin: 20px auto;
+}

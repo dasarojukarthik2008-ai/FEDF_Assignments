@@ -1,0 +1,35 @@
+<html>
+    <head>
+        <title>Form Validation</title>
+    </head>
+    <body align="center">
+        <div align="center">
+            <h1>Online Book Store</h1>
+        <nav>
+            <a href="register.html">Register</a>&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;
+            <a href="login.html">Login</a>
+        </nav>
+        </div>
+        <div>
+            <hr>
+            <h1>Form Registration</h1>
+            <form onsubmit="return formValidate()">
+            Full Name : <input id="name" type="text" placeholder="Enter Name">
+            <br><br>
+            E-mail : <input id="email" type="email" placeholder="Enter e-mail">
+            <br><br>
+            Password : <input id="password" type="password" placeholder="Enter Password">
+            <br><br>
+            Phone Number : <input id="phone" type="number" placeholder="Enter Phone Number">
+            <br><br>
+            Gender : <input name="gender" type="radio">Male
+            <input name="gender" type="radio">Female
+            <br><br>Address : <br>
+            <textarea rows="4" cols="25"></textarea>
+            <br><br>
+            <button type="submit">Submit</button>
+            </form>
+        <script src="script.js"></script>
+        </div>
+    </body>
+</html>

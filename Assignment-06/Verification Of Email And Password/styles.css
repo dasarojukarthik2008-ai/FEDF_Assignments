@@ -1,0 +1,35 @@
+body {
+    text-align: center;
+    background-color: bisque;
+}
+
+.login {
+    width: 300px;
+    margin: 100px auto;
+    background-color: chartreuse;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+input {
+    width: 70%;
+    padding: 20px;
+    background-color: aqua;
+    color: blue;
+}
+
+button {
+    padding: 25px;
+    background-color: blueviolet;
+    color: cornsilk;
+}
+
+input:hover {
+    background-color: lightcoral;
+    color: black;
+}
+
+button:hover {
+    background-color: steelblue;
+    color: black;
+}

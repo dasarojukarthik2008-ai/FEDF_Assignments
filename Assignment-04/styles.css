@@ -1,0 +1,30 @@
+body {
+    text-align: center;
+    background-color: lightblue;
+    text-align: center;
+}
+
+.valid{
+    width: 1000px;
+    margin: 100px auto;
+    background-color: azure;
+    text-align: center;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+input {
+    width: 80%;
+    padding: 20px;
+    color: red;
+}
+
+button {
+    background-color: blue;
+    padding: 20px;
+    color: azure;
+}
+
+input:hover {
+    background-color: aqua;
+}

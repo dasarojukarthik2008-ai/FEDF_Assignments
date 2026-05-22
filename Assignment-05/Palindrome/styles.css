@@ -1,0 +1,31 @@
+body {
+    background-color: powderblue;
+    text-align: center;
+}
+
+.pal {
+    background-color: beige;
+    width: 350px;
+    margin: 100px auto;
+    padding: 40px;
+    border-radius: 20px;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+}
+
+button {
+    padding: 30px;
+    background-color: red;
+    color: white;
+}
+
+input:hover {
+    background-color: aqua;
+}
+
+button:hover {
+    background-color: blue;
+}

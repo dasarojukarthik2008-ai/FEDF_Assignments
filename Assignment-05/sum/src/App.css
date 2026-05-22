@@ -1,0 +1,44 @@
+body {
+  text-align: center;
+  background-color: beige;
+}
+
+.sum {
+  width: 400px;
+  height: 300px;
+  margin: 100px auto;
+  background-color: aquamarine;
+  border-radius: 20px;
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  background-color: cyan;
+  color: blue;
+  text-align: center;
+  display: inline-block;
+}
+
+input {
+  width: 70%;
+  padding: 15px;
+  color: cadetblue;
+  background-color: azure;
+}
+
+button {
+  background-color: blue;
+  color: white;
+  padding: 20px;
+}
+
+button:hover {
+  background-color: chartreuse;
+  color: black;
+}
+
+input:hover {
+  background-color: blanchedalmond;
+  color: black;
+}

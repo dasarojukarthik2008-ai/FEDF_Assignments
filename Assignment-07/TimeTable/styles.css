@@ -1,0 +1,36 @@
+body {
+    background-color: lightcyan;
+    text-align: center;
+}
+
+h1 {
+    color: darkblue;
+}
+
+table {
+    width: 95%;
+    margin: auto;
+    border-collapse: collapse;
+    background-color: aqua;
+}
+
+th {
+    background-color: green;
+    color: black;
+    padding: 15px;
+}
+
+td {
+    border: 1px solid black;
+    padding: 15px;
+}
+
+tr:hover {
+    background-color: beige;
+}
+
+#lunch {
+    background-color: gold;
+    font-weight: bold;
+    color: black;
+}
